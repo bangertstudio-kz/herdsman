@@ -1,3 +1,7 @@
+## 1.0.7
+
+- Repository moved to https://github.com/bangertstudio-kz/herdsman
+
 ## 0.0.1
 
 - first commit
